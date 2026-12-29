@@ -5,7 +5,6 @@ import { ArrowRight, ArrowUpRight, X } from 'lucide-react'
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { workProjects, getProjectDetailHref } from '@/lib/projects'
 import { useEffect, useState } from 'react'
 import { BsGithub, BsLinkedin } from 'react-icons/bs'
 
@@ -16,7 +15,7 @@ const links = [
   { label: 'Contact', href: '/contact' },
 ]
 
-const menuProjects = workProjects.filter(project => ['leban-street', 'swiftlink'].includes(project.slug))
+type MenuProject = { slug: string; name: string; detailPath: string; image: string }
 
 function LocalTime() {
   const [time, setTime] = useState('—:—')
@@ -37,7 +36,7 @@ function LocalTime() {
   )
 }
 
-export default function Header() {
+export default function Header({ menuProjects }: { menuProjects: MenuProject[] }) {
   const [open, setOpen] = useState(false)
   const pathname = usePathname()
   return (
@@ -62,7 +61,7 @@ export default function Header() {
                   <div className='flex items-center justify-between gap-4 border-b border-white/15 pb-4 text-xs text-gray-400'><span>Explore</span><Dialog.Close aria-label='Close navigation menu' className='flex size-9 items-center justify-center text-white hover:bg-white/10'><X className='size-5' /></Dialog.Close></div>
                   <nav aria-label='Primary navigation' className='flex flex-col gap-1'>
                     {links.map(link => (
-                      <Link key={link.label} href={link.href} aria-current={link.href === pathname ? 'page' : undefined} onClick={() => setOpen(false)} className='menu-link flex min-h-11 items-center justify-between gap-6 text-lg'>
+                      <Link key={link.label} href={link.href} aria-current={link.href.split('#')[0] === pathname ? 'page' : undefined} onClick={() => setOpen(false)} className='menu-link flex min-h-11 items-center justify-between gap-6 text-lg'>
                         {link.label}
                         <ArrowUpRight aria-hidden='true' className='size-4' />
                       </Link>
@@ -74,15 +73,15 @@ export default function Header() {
                   <div className='flex flex-col gap-1'><p className='text-sm font-medium'>Afolabi Ridwan Damilare</p><p className='text-xs text-gray-400'>Frontend engineer</p></div>
                   <div className='flex items-center gap-5'>
                     <a aria-label='GitHub' href='https://github.com/mercyharbo' target='_blank' rel='noopener noreferrer' className='hero-link flex min-h-11 items-center'><BsGithub className='size-4' /></a>
-                    <a aria-label='LinkedIn' href='https://linkedin.com/in/codewithmercy1' target='_blank' rel='noopener noreferrer' className='hero-link flex min-h-11 items-center'><BsLinkedin className='size-4' /></a>
-                    <a href='/Afolabi%20Ridwan%20Damilare.pdf' target='_blank' rel='noopener noreferrer' className='hero-link flex min-h-11 items-center gap-2 text-xs'>Résumé<ArrowUpRight aria-hidden='true' className='size-3' /></a>
+                    <a aria-label='LinkedIn' href='https://www.linkedin.com/in/codewithmercy1/' target='_blank' rel='noopener noreferrer' className='hero-link flex min-h-11 items-center'><BsLinkedin className='size-4' /></a>
+                    <a href='/Afolabi-Frontend.pdf' target='_blank' rel='noopener noreferrer' className='hero-link flex min-h-11 items-center gap-2 text-xs'>View CV<ArrowUpRight aria-hidden='true' className='size-3' /></a>
                   </div>
                 </div>
               </div>
               <div className='hidden grid-rows-2 md:col-span-3 md:grid'>
                 {menuProjects.map(project => (
-                  <Link key={project.slug} href={getProjectDetailHref(project)} onClick={() => setOpen(false)} className='menu-project relative isolate flex min-h-56 items-end overflow-hidden p-6'>
-                    <Image src={project.cover.src} alt='' fill sizes='400px' className='-z-10 object-cover brightness-50' />
+                  <Link key={project.slug} href={project.detailPath} onClick={() => setOpen(false)} className='menu-project relative isolate flex min-h-56 items-end overflow-hidden p-6'>
+                    <Image src={project.image} alt='' fill sizes='400px' className='-z-10 object-cover brightness-50' />
                     <span className='flex w-full items-center justify-between gap-4 text-sm font-medium'>
                       {project.name}<ArrowUpRight className='size-4' aria-hidden='true' />
                     </span>
@@ -95,7 +94,7 @@ export default function Header() {
         <LocalTime />
         <Link href='/contact' className='header-contact hidden h-12 items-center bg-black text-sm md:flex'>
           <Image src='/IMG-1.png' alt='' width={48} height={48} className='h-12 w-12 object-cover grayscale' />
-          <span className='px-5'>Let’s talk</span><span className='flex h-full w-12 items-center justify-center bg-red-600'><ArrowRight aria-hidden='true' className='size-5' /></span>
+          <span className='px-5'>Contact me</span><span className='flex h-full w-12 items-center justify-center bg-red-600'><ArrowRight aria-hidden='true' className='size-5' /></span>
         </Link>
       </div>
     </header>

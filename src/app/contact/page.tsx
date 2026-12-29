@@ -2,7 +2,7 @@ import { ArrowUpRight } from 'lucide-react'
 import ContactForm from '@/components/contact-form'
 import { SectionLabel } from '@/components/editorial'
 import HeroMotion from '@/components/hero-motion'
-import { createMetadata } from '@/lib/seo'
+import { absoluteUrl, createMetadata, siteConfig } from '@/lib/seo'
 
 export const metadata = createMetadata({
   title: 'Contact',
@@ -11,8 +11,17 @@ export const metadata = createMetadata({
 })
 
 export default function ContactPage() {
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'ContactPage',
+    name: 'Contact ' + siteConfig.author.name,
+    url: absoluteUrl('/contact'),
+    about: { '@type': 'Person', name: siteConfig.author.name, url: siteConfig.url },
+  }
+
   return (
     <>
+      <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
       <section aria-labelledby='contact-title' className='relative bg-dark text-white'>
         <HeroMotion />
         <div className='editorial-container flex flex-col gap-8 pb-16 pt-40 md:pb-24 md:pt-48'>
@@ -37,8 +46,8 @@ export default function ContactPage() {
             <div className='flex flex-col gap-4 border-t border-gray-200 pt-6'>
               <p className='text-xs text-gray-600'>A little more context</p>
               <div className='flex flex-wrap gap-x-6 gap-y-2'>
-                <a href='/Afolabi%20Ridwan%20Damilare.pdf' target='_blank' rel='noopener noreferrer' className='flex min-h-11 items-center gap-2 text-sm hover:text-red-700'>View résumé<ArrowUpRight aria-hidden='true' className='size-4' /></a>
-                <a href='https://linkedin.com/in/codewithmercy1' target='_blank' rel='noopener noreferrer' className='flex min-h-11 items-center gap-2 text-sm hover:text-red-700'>LinkedIn<ArrowUpRight aria-hidden='true' className='size-4' /></a>
+                <a href='/Afolabi-Frontend.pdf' target='_blank' rel='noopener noreferrer' className='flex min-h-11 items-center gap-2 text-sm hover:text-red-700'>View CV<ArrowUpRight aria-hidden='true' className='size-4' /></a>
+                <a href='https://www.linkedin.com/in/codewithmercy1/' target='_blank' rel='noopener noreferrer' className='flex min-h-11 items-center gap-2 text-sm hover:text-red-700'>LinkedIn<ArrowUpRight aria-hidden='true' className='size-4' /></a>
                 <a href='https://github.com/mercyharbo' target='_blank' rel='noopener noreferrer' className='flex min-h-11 items-center gap-2 text-sm hover:text-red-700'>GitHub<ArrowUpRight aria-hidden='true' className='size-4' /></a>
               </div>
             </div>

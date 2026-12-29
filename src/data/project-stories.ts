@@ -15,8 +15,8 @@ export const hrisStory: ProjectStory = {
   introduction: 'An HR platform frontend connecting employee self-service with onboarding, document review, leave approvals, offboarding, and workforce reporting for administrators.',
   role: 'Frontend development',
   scope: 'Employee and admin dashboards, onboarding, staff records, document workflows, leave, offboarding, and analytics.',
-  problemTitle: 'Make the employee journey easier to manage.',
-  focusTitle: 'Everyday HR, from both sides.',
+  problemTitle: 'Who can review a leave request?',
+  focusTitle: 'Employee requests and HR decisions.',
   deliveryTitle: 'Connected employee and admin workflows.',
   problem: 'Employees need clear ways to maintain their information, submit documents, and request leave. HR teams need to review those requests, manage staff records, and understand workforce activity. I worked on frontend flows that connect these responsibilities across separate employee and administrator workspaces, with shared forms, data handling, and action feedback.',
   focus: [
@@ -40,11 +40,11 @@ export const hrisStory: ProjectStory = {
 export const openRoleStory: ProjectStory = {
   introduction: 'A candidate-facing frontend connecting onboarding, profile and résumé management, AI-assisted writing, application tracking, billing, and browser-extension setup.',
   role: 'Lead Frontend Engineer',
-  problemTitle: 'Bring the application journey together.',
+  problemTitle: 'One profile, many applications.',
   focusTitle: 'From first sign-in to the next application.',
   deliveryTitle: 'A connected candidate workspace.',
   scope: 'Authentication, onboarding, candidate profiles, AI writing tools, application dashboards, billing, extension connection, and public application forms.',
-  problem: 'A candidate needs more than an application list. Their profile, résumé, preferences, generated materials, subscription, and browser-extension setup all affect what they can do next. I built frontend flows that connect those parts of OpenRoleHQ while keeping account state, loading feedback, and next steps understandable.',
+  problem: 'Candidates move between a job board, their CV and the application tracker. I built the frontend that connects these steps, including the feedback that tells a candidate whether their browser extension is connected and which documents they have saved.',
   focus: [
     {
       title: 'Authentication, onboarding, and candidate profiles',
@@ -88,13 +88,13 @@ export const swiftLinkStory: ProjectStory = {
   scope: 'OTP onboarding, customer and admin dashboards, service purchases, wallet funding, provider integrations, reconciliation, and support.',
   problemTitle: 'A payment request is only the beginning.',
   focusTitle: 'From the interface to settlement.',
-  deliveryTitle: 'An end-to-end product to learn from.',
-  problem: 'A bill-payment product needs to connect what customers see with what payment and service providers actually confirm. Wallet transfers, pending purchases, delayed callbacks, and failed transactions all affect the experience. I built SwiftLink as a self-initiated product to deepen my fintech engineering skills across those workflows, from mobile purchase screens to backend settlement and operational tools.',
+  deliveryTitle: 'From a wallet transfer to a receipt.',
+  problem: 'When a provider is slow to respond, a customer needs to know whether to wait or try again. I built SwiftLink to keep payments traceable across the customer’s transaction history, provider checks and the administrator’s review tools.',
   focus: [
     { title: 'A connected frontend and backend', description: 'Built the Next.js frontend around a same-origin API layer connected to an Express backend. Shared validation contracts, PostgreSQL data, Prisma, SWR, and Zustand support the path from a customer action to its stored transaction state.' },
     { title: 'Customer onboarding and everyday payments', description: 'Implemented email OTP onboarding, profile completion, transaction PIN flows, and purchase journeys for airtime, mobile data, electricity, cable TV, and betting-wallet funding. Saved beneficiaries, spending insights, transaction history, and downloadable receipts support repeat use.' },
-    { title: 'Wallet funding and transfer reconciliation', description: 'Integrated dedicated bank-account funding through Monnify, with verified callbacks and reconciliation for transfers. Database-backed wallet operations track credits and debits, using provider references and idempotent operations to handle repeated processing attempts.' },
-    { title: 'Provider outcomes and transaction recovery', description: 'Connected service purchases to provider verification, pending states, reconciliation, refunds, and reversals. Callback processing and authenticated provider requery help resolve uncertain outcomes; electricity fulfillment also includes token recovery and receipt delivery.' },
+    { title: 'Wallet funding and transfer reconciliation', description: 'I integrated Monnify virtual accounts for bank transfers. A callback can arrive late or more than once. I used the provider reference to identify the same transfer on repeat attempts and made wallet credits idempotent. Reconciliation provides a second way to check a delayed transfer.' },
+    { title: 'Provider outcomes and transaction recovery', description: 'A timeout alone cannot tell us whether a provider delivered a purchase. The interface can show a pending transaction while the backend checks the provider again. I implemented reconciliation, refunds and reversals for unsuccessful purchases, plus token recovery for electricity payments.' },
     { title: 'Administrator operations and reporting', description: 'Built dashboards for revenue, tracked profit, service activity, customer status, and transaction review. Admin workflows include wallet adjustments, reconciliation, support replies, and broadcasts, while super admin tools manage administrator access and its audit history.' },
     { title: 'Support and an installable web experience', description: 'Implemented customer support conversations, in-app notifications, web push integration, and PDF or image receipt exports. Responsive layouts and PWA installation support let the same web product work across mobile customer flows and desktop operations.' },
   ],
@@ -109,7 +109,7 @@ export const swiftLinkStory: ProjectStory = {
 }
 
 export const lebanStreetStory: ProjectStory = {
-  introduction: 'An active restaurant ordering and operations platform I built, connecting the customer storefront with kitchen, sales, inventory, and super admin dashboards.',
+  introduction: 'I built the frontend for a restaurant ordering platform, connecting the customer storefront with kitchen, sales, inventory, and super admin dashboards.',
   role: 'Frontend engineering',
   scope: 'Customer ordering and checkout, kitchen order queues, sales workflows, inventory management, and super admin reporting.',
   problemTitle: 'Connect the order to the operation.',
@@ -130,7 +130,7 @@ export const lebanStreetStory: ProjectStory = {
     'Sales order handling, kitchen handoff, and revenue reporting.',
     'Product and raw-material inventory interfaces with stock and wastage management.',
     'Super admin dashboards for order visibility, revenue, cost, and profit analytics.',
-    'An active restaurant platform that the business continues to use.',
+    'The restaurant has used the platform to manage orders and operations.',
   ],
 }
 
@@ -140,7 +140,7 @@ export const pawenStory: ProjectStory = {
   scope: 'Event pages, Contentful content integration, nomination and participation forms, travel information, and helpdesk integration.',
   problemTitle: 'One platform. Several ways to take part.',
   focusTitle: 'Content, participation, and support.',
-  deliveryTitle: 'More than an event landing page.',
+  deliveryTitle: 'From nominations to registration.',
   galleryDescription: 'The homepage introduces the event platform, while the three-experience section gives visitors a clear route into the Summit, Exhibition, and Awards Gala.',
   problem: 'PAWEN serves visitors with different goals: attending the Summit, exhibiting a business, applying to speak, nominating someone for an award, or planning a visit. The frontend needed to give each audience a clear path while keeping shared event information, content, and interaction patterns consistent across the website.',
   focus: [
@@ -156,5 +156,25 @@ export const pawenStory: ProjectStory = {
     'Nomination, registration, exhibitor, and speaker forms connected to Jotform.',
     'Travel planning, newsletter signup, and an integrated digital helpdesk.',
     'Reusable motion patterns, consent controls, and page-specific metadata.',
+  ],
+}
+
+export const goldStory: ProjectStory = {
+  introduction: 'I built a jewellery storefront for a family business that sells through its website and WhatsApp. The development preview shows the customer experience.',
+  role: 'Storefront and inventory development',
+  scope: 'Product discovery, guest orders, stock tracking and partial payments.',
+  problemTitle: 'One bracelet, two sales channels.',
+  problem: 'A shopper can find a bracelet online while another buyer arranges a purchase over WhatsApp. When there is only one piece left, the seller needs to track both the item and the amount still owed.',
+  focusTitle: 'Stock and payment are separate questions.',
+  focus: [
+    { title: 'Choosing a piece', description: 'I organised the catalogue around collections and individual product pages. Shoppers can inspect a piece on mobile, make an enquiry or start an order without creating an account.' },
+    { title: 'Recording a sale outside checkout', description: 'I built a mobile sales form so staff can record the agreed price and the amount received for a WhatsApp order. A buyer can owe a balance even after the piece has left available stock.' },
+    { title: 'Reading the stock position', description: 'The inventory view separates physical pieces, reservations and available units. Staff can search by name or SKU and check which items have sold out.' },
+  ],
+  deliveryTitle: 'From browsing to fulfilment.',
+  delivered: [
+    'Customers can find jewellery through search, collections and new arrivals.',
+    'Staff can record a deposit and review the outstanding balance on a sale.',
+    'The inventory view shows when the last available piece has been sold.',
   ],
 }

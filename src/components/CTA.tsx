@@ -9,8 +9,8 @@ export default function CTA({ number = '06' }: { number?: string }) {
         <aside className='hidden self-start md:col-span-1 md:block'><ProfileCard dark /></aside>
         <div className='flex flex-col gap-10 md:col-span-2 md:col-start-3'>
           <SectionLabel number={number}>Let’s make it happen</SectionLabel>
-          <SectionHeading id='contact-heading' text='Your next idea. Built with care.' />
-          <p className='max-w-lg text-base leading-relaxed text-gray-400'>A new product, a frontend that needs a rethink, or a team that could use another pair of hands. Tell me where you want to go.</p>
+          <SectionHeading id='contact-heading' text='Looking for a frontend engineer?' />
+          <p className='max-w-lg text-base leading-relaxed text-gray-400'>I’m available for full-time remote roles, international contracts and freelance projects. Tell me about the team, the product and where you need help.</p>
           <Link href='/contact' className='flex min-h-14 w-full items-center justify-between gap-8 bg-red-600 px-6 text-sm text-white hover:bg-red-700 sm:w-fit'>Start a conversation<ArrowUpRight aria-hidden='true' className='size-5' /></Link>
           <a href='mailto:damilare791@gmail.com' className='flex min-h-11 items-center gap-3 self-start text-sm hover:text-red-300'>damilare791@gmail.com<ArrowUpRight className='size-4' aria-hidden='true' /></a>
         </div>

@@ -6,7 +6,7 @@ export function SectionLabel({ number, children }: { number?: string; children: 
   return (
     <p className='flex items-center gap-2 text-xs'>
       <span aria-hidden='true' className='size-1.5 shrink-0 bg-red-600' />
-      {number ? <span className='text-gray-500'>{number}</span> : null}
+      {number ? <span className='opacity-80'>{number}</span> : null}
       {children}
     </p>
   )
@@ -29,10 +29,10 @@ export function ProfileCard({ dark = false }: { dark?: boolean }) {
   return (
     <div className={`flex flex-col border-t-2 border-red-600 ${dark ? 'text-white' : 'text-black'}`}>
       <div className='relative aspect-[3/4] overflow-hidden bg-gray-200'>
-        <Image src='/IMG-1.png' alt='Afolabi Ridwan Damilare, frontend engineer' fill sizes='(max-width: 767px) 80vw, 25vw' className='object-cover' />
+        <Image src='/IMG-1.png' alt='Afolabi Ridwan Damilare, frontend engineer' fill sizes='(max-width: 767px) min(90vw, 384px), 25vw' className='object-cover' />
       </div>
-      <a href={dark ? '/Afolabi%20Ridwan%20Damilare.pdf' : '/contact'} className='editorial-button group flex min-h-14 items-center justify-between bg-black text-sm text-white' {...(dark ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
-        <span className='px-5'>{dark ? 'View résumé' : 'Let’s work together'}</span>
+      <a href={dark ? '/Afolabi-Frontend.pdf' : '/contact'} className='editorial-button group flex min-h-14 items-center justify-between bg-black text-sm text-white' {...(dark ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
+        <span className='px-5'>{dark ? 'View CV' : 'Let’s work together'}</span>
         <span className='flex min-h-14 w-14 items-center justify-center bg-red-600'><ArrowUpRight aria-hidden='true' className='size-5' /></span>
       </a>
       <div className={`flex flex-col gap-5 border-x border-b p-5 ${dark ? 'border-white/10' : 'border-gray-200'}`}>

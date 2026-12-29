@@ -24,7 +24,7 @@ export default function WorkCollection({ projects }: { projects: Project[] }) {
                   <p className='text-sm leading-relaxed text-gray-600'>{project.description}</p>
                 </div>
                 <div className='flex flex-col gap-3 border-l-2 border-red-600 pl-5'>
-                  <h3 className='text-sm font-medium'>My contribution</h3>
+                  <h3 className='text-sm font-medium'>{project.role}</h3>
                   <p className='text-sm leading-relaxed text-gray-600'>{project.notes}</p>
                 </div>
                 <ul aria-label={`${project.name} technologies`} className='flex flex-wrap gap-x-4 gap-y-2 text-xs text-gray-600'>
@@ -34,8 +34,8 @@ export default function WorkCollection({ projects }: { projects: Project[] }) {
                   <div className='flex flex-wrap gap-3'>
                     <ProjectDetailsAction project={project} />
                     {project.website ? (
-                      <a href={project.website} target='_blank' rel='noopener noreferrer' aria-label={`Visit ${project.name} live website`} className='flex min-h-12 items-center justify-between gap-6 bg-red-600 px-5 text-sm text-white transition-colors hover:bg-red-700'>
-                        Live website<ArrowUpRight aria-hidden='true' className='size-4' />
+                      <a href={project.website} target='_blank' rel='noopener noreferrer' aria-label={`Visit ${project.name} ${project.preview ? "development preview" : "live website"}`} className='flex min-h-12 items-center justify-between gap-6 bg-red-600 px-5 text-sm text-white transition-colors hover:bg-red-700'>
+                        {project.preview ? 'Development preview' : 'Live website'}<ArrowUpRight aria-hidden='true' className='size-4' />
                       </a>
                     ) : null}
                   </div>

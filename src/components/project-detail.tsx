@@ -39,7 +39,7 @@ export default function ProjectDetail({
               <h1
                 id='project-title'
                 data-hero-reveal
-                className='text-5xl leading-none font-medium sm:text-6xl lg:text-8xl'
+                className='text-[clamp(2rem,11vw,3.75rem)] leading-none font-medium lg:text-[clamp(4rem,7vw,6rem)]'
               >
                 {project.name}
               </h1>
@@ -86,7 +86,7 @@ export default function ProjectDetail({
                 rel='noopener noreferrer'
                 className='flex min-h-12 items-center justify-between gap-8 bg-red-600 px-5 text-sm text-white hover:bg-red-700'
               >
-                Visit live website
+                {project.preview ? 'Development preview' : 'Visit live website'}
                 <ArrowUpRight aria-hidden='true' className='size-4' />
               </a>
             ) : <p className='text-sm text-gray-400'>{unavailableLinkLabel}</p>}
@@ -105,7 +105,7 @@ export default function ProjectDetail({
         {project.gallery && project.gallery.length > 1 ? (
           <section aria-labelledby='gallery-title' className='bg-white text-black'>
             <div className='editorial-container flex flex-col gap-10 py-16 md:py-24'>
-              <div className='flex flex-col gap-5'><SectionLabel>Inside the product</SectionLabel><h2 id='gallery-title' className='text-3xl font-medium sm:text-4xl'>Built for the way people use it.</h2><p className='max-w-xl text-base leading-relaxed text-gray-600'>{story.galleryDescription ?? 'A closer look at the interfaces and workflows behind the project.'}</p></div>
+              <div className='flex flex-col gap-5'><SectionLabel>Inside the product</SectionLabel><h2 id='gallery-title' className='text-3xl font-medium sm:text-4xl'>{project.name} in use</h2><p className='max-w-xl text-base leading-relaxed text-gray-600'>{story.galleryDescription ?? 'A closer look at the interfaces and workflows behind the project.'}</p></div>
               <ProjectGallery project={project} includeCover={false} />
             </div>
           </section>
@@ -171,7 +171,7 @@ export default function ProjectDetail({
         >
           <div className='editorial-container editorial-grid grid gap-12 py-20 md:grid-cols-4 md:gap-0 md:py-28'>
             <div className='flex flex-col gap-8 md:col-span-2 md:pr-16'>
-              <SectionLabel number='03'>Delivered capabilities</SectionLabel>
+              <SectionLabel number='03'>What users can do</SectionLabel>
               <SectionHeading
                 id='delivery-title'
                 text={story.deliveryTitle}
@@ -216,7 +216,7 @@ export default function ProjectDetail({
               href='/contact'
               className='flex min-h-12 items-center gap-3 text-sm hover:text-red-700'
             >
-              Discuss a similar project
+              Discuss a role or project
               <ArrowUpRight aria-hidden='true' className='size-4' />
             </a>
           </div>

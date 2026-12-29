@@ -3,7 +3,7 @@ import Link from 'next/link'
 
 const socialLinks = [
   { label: 'GitHub', href: 'https://github.com/mercyharbo' },
-  { label: 'LinkedIn', href: 'https://linkedin.com/in/codewithmercy1' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/codewithmercy1/' },
   { label: 'X', href: 'https://x.com/codewithmercy' },
 ]
 

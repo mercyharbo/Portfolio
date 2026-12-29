@@ -76,7 +76,7 @@
 
 .portfolio-header { padding: 2rem 3rem; }
 .portfolio-hero { min-height: max(720px, 100svh); }
-.hero-content { padding: 12rem 3rem 0; }
+.hero-content { padding: 12rem 3rem 0; background: linear-gradient(transparent, rgb(0 0 0 / 48%) 44%); }
 .hero-grid { left: 3rem; right: 3rem; }
 .hero-wordmark {
   font-family: var(--font-sans);
@@ -120,7 +120,9 @@
 }
 .editorial-grid { --grid-line: rgb(0 0 0 / 0.06); }
 .editorial-dark .editorial-grid { --grid-line: rgb(255 255 255 / 0.06); }
-.editorial-heading { text-wrap: balance; }
+.editorial-heading { text-wrap: balance; overflow-wrap: anywhere; }
+.editorial-heading > span { max-width: 100%; }
+.editorial-container :is(h1,h2,h3) { overflow-wrap: anywhere; }
 .editorial-button { transition: background-color 200ms ease; }
 .editorial-button svg { transition: transform 200ms ease; }
 .editorial-button:hover svg { transform: translate(2px, -2px); }
@@ -155,7 +157,7 @@
   .portfolio-header { padding: 1.25rem 1.5rem; }
   .header-brand { width: 100%; justify-content: space-between; }
   .portfolio-hero { min-height: max(600px, 78svh); }
-  .hero-content { padding: 12rem 1.5rem 0; }
+  .hero-content { padding: 10rem 1.5rem 0; background: linear-gradient(transparent, rgb(0 0 0 / 65%) 54%); }
   .hero-grid { left: 1.5rem; right: 1.5rem; }
   .hero-wordmark { font-size: 10.3vw; }
   .portfolio-menu {
@@ -169,7 +171,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
+  html.scroll-smooth { scroll-behavior: auto; }
   .portfolio-menu, .portfolio-menu-backdrop, .hero-link, .menu-link,
   .hero-link svg, .menu-link svg, .header-contact svg, .menu-project img {
     transition: none;

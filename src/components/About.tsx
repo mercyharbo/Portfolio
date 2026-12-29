@@ -2,12 +2,12 @@ import { ProfileCard, SectionLabel } from './editorial'
 import Link from 'next/link'
 import { ArrowUpRight } from 'lucide-react'
 
-const introduction = 'I’m Afolabi Ridwan Damilare. I build thoughtful interfaces for products with real complexity — turning business goals, design decisions, and APIs into experiences people can actually use.'
+const introduction = 'I build both sides of a transaction, from the screen where a customer pays to the dashboard where a team resolves a problem.'
 const facts = [
   { value: '4+', title: 'Years of experience', text: 'Building for the web across product teams and independent projects.' },
   { value: 'React', title: 'Core expertise', text: 'React, Next.js, and TypeScript — from reusable UI to complete workflows.' },
-  { value: 'Product', title: 'Engineering mindset', text: 'SaaS dashboards, commerce, and interfaces that support real operations.' },
-  { value: 'Delivery', title: 'From idea to interface', text: 'Architecture, integration, accessibility, performance, and the final polish.' },
+  { value: 'SaaS', title: 'Engineering mindset', text: 'SaaS dashboards, commerce, and interfaces that support real operations.' },
+  { value: 'APIs', title: 'Backend integrations', text: 'Payment callbacks, authentication and REST services.' },
 ]
 
 export default function About() {
@@ -23,7 +23,7 @@ export default function About() {
             {introduction.split(' ').map((word, index) => <span key={index} data-word aria-hidden='true'>{word} </span>)}
           </p>
           <p className='max-w-lg text-base leading-relaxed text-gray-600'>
-            I work closely with founders, designers, and product teams. My focus is a frontend that is clear to use, dependable in production, and straightforward for the next engineer to maintain.
+            I work with founders, designers and engineers on production applications. I also built SwiftLink independently, from its mobile payment screens to the backend that reconciles bank transfers.
           </p>
           <Link href='/about' className='flex min-h-11 items-center gap-3 self-start text-sm hover:text-red-700'>More about me<ArrowUpRight aria-hidden='true' className='size-4' /></Link>
           <div className='grid grid-cols-1 gap-0 sm:grid-cols-2'>

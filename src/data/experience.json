@@ -5,7 +5,7 @@
     "company": "OpenRoleHQ",
     "type_of_job": "Contract",
     "duration": "November 2025 - Present",
-    "description": "Built AI workflow screens, onboarding, resume tooling, and dashboard flows that help candidates move through applications with less friction."
+    "description": "I built candidate onboarding, application tracking, AI-assisted CV editing and subscription checkout."
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "company": "Adaptibles",
     "type_of_job": "Contract",
     "duration": "November 2025 - Present",
-    "description": "Lead frontend delivery across the public website, learner and instructor dashboards, and a separate admin portal for an inclusive learning platform in development. Build course, checkout, subscription, and learning flows alongside admin review, moderation, reporting, role management, and accessibility preferences."
+    "description": "I lead frontend work on an inclusive learning platform in development. Learners can set accessibility preferences, complete assessments and download certificates. I also built instructor dashboards and course approval tools for administrators."
   },
   {
     "id": 3,
@@ -21,7 +21,15 @@
     "company": "HRIS",
     "type_of_job": "Contract",
     "duration": "September 2025 - March 2026",
-    "description": "Shipped admin workflows for onboarding, document review, workforce data, and reporting so HR teams could manage operations with more confidence."
+    "description": "I built employee onboarding, document review, leave approvals and reporting for HR teams."
+  },
+  {
+    "id": 6,
+    "role": "Frontend Developer",
+    "company": "Leban Street",
+    "type_of_job": "Freelance",
+    "duration": "August 2025 - October 2025",
+    "description": "I connected online orders to kitchen queues, inventory records and revenue reports."
   },
   {
     "id": 4,

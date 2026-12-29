@@ -1,118 +1,11 @@
 [
   {
-    "id": 2,
-    "slug": "leban-street",
-    "name": "Leban Street",
-    "title": "Leban Street - Restaurant Ordering & Operations",
-    "description": "An active restaurant platform I built that the business continues to use. It connects customer ordering and checkout with kitchen, sales, inventory, and super admin dashboards for managing orders, stock, and revenue.",
-    "website": "https://lebanstreet.com",
-    "location": "Remote",
-    "categories": [
-      "E-commerce",
-      "Restaurant operations",
-      "Dashboards"
-    ],
-    "tech_stack": [
-      "Next.js",
-      "REST APIs",
-      "SEO",
-      "Zustand",
-      "Google Places API",
-      "Recharts",
-      "SWR"
-    ],
-    "notes": "Built the customer ordering frontend and operational dashboards for kitchen preparation, sales order handling, inventory and raw materials, and super admin revenue and cost reporting. Connected these API-backed interfaces with role-specific navigation and state management.",
-    "role": "Frontend engineering",
-    "cover": {
-      "src": "/images/projects/leban-street-mockup.webp",
-      "original": "/leban-street.jpg",
-      "width": 2400,
-      "height": 1697,
-      "alt": "Leban Street mobile ordering interface shown in the original phone mockup on a dark background",
-      "caption": "The original Leban Street presentation mockup. See the live catalogue capture below for the current interface."
-    },
-    "detailPath": "/work/leban-street",
-    "gallery": [
-      {
-        "src": "/images/projects/leban-street-mockup.webp",
-        "original": "/leban-street.jpg",
-        "width": 2400,
-        "height": 1697,
-        "alt": "Leban Street mobile ordering interface shown in the original phone mockup on a dark background",
-        "caption": "The original Leban Street presentation mockup. See the live catalogue capture below for the current interface."
-      },
-      {
-        "src": "/images/projects/leban-street-catalogue.webp",
-        "original": "/images/projects/originals/leban-street-catalogue.png",
-        "width": 2880,
-        "height": 2000,
-        "alt": "Leban Street food catalogue with category navigation and ordering cards",
-        "caption": "The live Leban Street catalogue, showing menu categories and food ordering cards."
-      }
-    ]
-  },
-  {
-    "id": 3,
-    "slug": "pawen",
-    "detailPath": "/work/pawen",
-    "name": "PAWEN",
-    "title": "PAWEN - Event Website & Participation Flows",
-    "description": "A connected frontend for the PAWEN Summit, Exhibition, and Awards Gala. It combines Contentful-backed speakers and awards content with nominations, registration and exhibitor forms, travel guidance, and a digital helpdesk integration.",
-    "website": "https://thepawenawards.org/",
-    "location": "Remote",
-    "role": "Full frontend implementation",
-    "categories": [
-      "Event platform",
-      "Content management",
-      "Participation flows"
-    ],
-    "tech_stack": [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Tailwind CSS",
-      "SWR",
-      "Zustand",
-      "Framer Motion",
-      "Contentful",
-      "Zod",
-      "Jotform"
-    ],
-    "notes": "Implemented the full public-facing frontend, including responsive event pages, Contentful content presentation, multi-step participation forms connected to Jotform, travel information, Nviti helpdesk integration, and consent-aware analytics.",
-    "cover": {
-      "src": "/images/projects/pawen-hero.webp",
-      "original": "/images/projects/originals/pawen-hero.png",
-      "width": 2880,
-      "height": 1800,
-      "alt": "PAWEN Awards and Summit homepage with purple and gold event branding",
-      "caption": "The live PAWEN homepage and its event navigation."
-    },
-    "gallery": [
-      {
-        "src": "/images/projects/pawen-hero.webp",
-        "original": "/images/projects/originals/pawen-hero.png",
-        "width": 2880,
-        "height": 1800,
-        "alt": "PAWEN Awards and Summit homepage with purple and gold event branding",
-        "caption": "The live PAWEN homepage and its event navigation."
-      },
-      {
-        "src": "/images/projects/pawen-experiences.webp",
-        "original": "/images/projects/originals/pawen-experiences.png",
-        "width": 2560,
-        "height": 1536,
-        "alt": "PAWEN Summit, Exhibition, and Awards Gala experience cards",
-        "caption": "Three connected event experiences presented through a shared frontend system."
-      }
-    ]
-  },
-  {
     "id": 4,
     "slug": "swiftlink",
     "detailPath": "/work/swiftlink",
     "name": "SwiftLink",
-    "title": "SwiftLink - Self-Initiated Fintech Product",
-    "description": "A self-initiated fintech product I built across the frontend and backend. SwiftLink connects bill purchases and bank-transfer wallet funding with provider reconciliation, customer support, and operational dashboards for administrators.",
+    "title": "SwiftLink - Wallets and bill payments",
+    "description": "I built the payment screens and backend that connect a customer’s bank transfer to a wallet credit, then track each bill purchase through provider confirmation.",
     "website": "https://www.switftlink.live/",
     "location": "Self-initiated product",
     "role": "Product ownership & full-stack engineering",
@@ -187,8 +80,8 @@
     "detailPath": "/work/openrolehq",
     "name": "OpenRoleHQ",
     "title": "OpenRoleHQ - AI Job Search Workspace",
-    "description": "A candidate-facing job-search workspace. I built frontend flows for authentication, guided onboarding, profile and résumé management, AI-assisted writing, application tracking, subscriptions, and browser-extension connection.",
-    "website": "https://openrolehq.com",
+    "description": "I built the candidate workspace where job seekers manage their CV, generate tailored documents and track applications across the web app and browser extension.",
+    "website": "https://www.openrolehq.com",
     "location": "Remote",
     "categories": [
       "AI Automation",
@@ -228,7 +121,7 @@
     "slug": "hris",
     "name": "HRIS",
     "title": "HRIS - Employee & HR Operations",
-    "description": "An HR platform frontend connecting employee self-service with administrator workflows for onboarding, staff records, document review, leave approvals, offboarding, and workforce analytics.",
+    "description": "I built separate employee and HR workspaces so staff can submit leave requests and administrators can review them against employee records.",
     "detailPath": "/work/hris",
     "location": "Remote / Enterprise",
     "categories": [
@@ -260,5 +153,143 @@
       "alt": "HRIS leave-management interface with balances, requests, a leave tracker, and history",
       "caption": "Original HRIS leave-management interface, shown at its native resolution with the account toolbar omitted."
     }
+  },
+  {
+    "id": 2,
+    "slug": "leban-street",
+    "name": "Leban Street",
+    "title": "Leban Street - Restaurant Ordering & Operations",
+    "description": "Leban Street has used this platform to run restaurant operations. An order moves from online checkout to sales review and kitchen preparation, with separate tools for stock and cost reporting.",
+    "website": "https://lebanstreet.com",
+    "location": "Remote",
+    "categories": [
+      "E-commerce",
+      "Restaurant operations",
+      "Dashboards"
+    ],
+    "tech_stack": [
+      "Next.js",
+      "REST APIs",
+      "SEO",
+      "Zustand",
+      "Google Places API",
+      "Recharts",
+      "SWR"
+    ],
+    "notes": "Built the customer ordering frontend and operational dashboards for kitchen preparation, sales order handling, inventory and raw materials, and super admin revenue and cost reporting. Connected these API-backed interfaces with role-specific navigation and state management.",
+    "role": "Frontend engineering",
+    "cover": {
+      "src": "/images/projects/leban-street-mockup.webp",
+      "original": "/leban-street.jpg",
+      "width": 2400,
+      "height": 1697,
+      "alt": "Leban Street mobile ordering interface shown in the original phone mockup on a dark background",
+      "caption": "The original Leban Street presentation mockup. See the live catalogue capture below for the current interface."
+    },
+    "detailPath": "/work/leban-street",
+    "gallery": [
+      {
+        "src": "/images/projects/leban-street-mockup.webp",
+        "original": "/leban-street.jpg",
+        "width": 2400,
+        "height": 1697,
+        "alt": "Leban Street mobile ordering interface shown in the original phone mockup on a dark background",
+        "caption": "The original Leban Street presentation mockup. See the live catalogue capture below for the current interface."
+      },
+      {
+        "src": "/images/projects/leban-street-catalogue.webp",
+        "original": "/images/projects/originals/leban-street-catalogue.png",
+        "width": 2880,
+        "height": 2000,
+        "alt": "Leban Street food catalogue with category navigation and ordering cards",
+        "caption": "The live Leban Street catalogue, showing menu categories and food ordering cards."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "0210-gold",
+    "name": "0210 Gold",
+    "title": "0210 Gold - Jewellery commerce and inventory",
+    "detailPath": "/work/0210-gold",
+    "location": "Family business",
+    "role": "Storefront and inventory development",
+    "categories": [
+      "E-commerce",
+      "Retail operations"
+    ],
+    "tech_stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Technical SEO"
+    ],
+    "website": "https://zero210-gold.vercel.app/",
+    "preview": true,
+    "description": "A jewellery shop where customers can browse collections and order as guests. Staff can also record sales agreed on WhatsApp and see which pieces are still available.",
+    "notes": "I built the shopping experience and inventory tools for a family business, including product discovery, guest ordering and a way to record a sale with a partial payment.",
+    "cover": {
+      "src": "/images/projects/0210-stock.webp",
+      "original": "/images/projects/0210-stock.webp",
+      "width": 2160,
+      "height": 1650,
+      "alt": "0210 Gold mobile inventory before and after the last available bracelet is sold",
+      "caption": "Inventory before and after a sale in a recorded demonstration. The stock counts illustrate the workflow."
+    }
+  },
+  {
+    "id": 3,
+    "slug": "pawen",
+    "detailPath": "/work/pawen",
+    "name": "PAWEN",
+    "title": "PAWEN - Event Website & Participation Flows",
+    "description": "A connected frontend for the PAWEN Summit, Exhibition, and Awards Gala. It combines Contentful-backed speakers and awards content with nominations, registration and exhibitor forms, travel guidance, and a digital helpdesk integration.",
+    "website": "https://thepawenawards.org/",
+    "location": "Remote",
+    "role": "Full frontend implementation",
+    "categories": [
+      "Event platform",
+      "Content management",
+      "Participation flows"
+    ],
+    "tech_stack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "SWR",
+      "Zustand",
+      "Framer Motion",
+      "Contentful",
+      "Zod",
+      "Jotform"
+    ],
+    "notes": "Implemented the full public-facing frontend, including responsive event pages, Contentful content presentation, multi-step participation forms connected to Jotform, travel information, Nviti helpdesk integration, and consent-aware analytics.",
+    "cover": {
+      "src": "/images/projects/pawen-hero.webp",
+      "original": "/images/projects/originals/pawen-hero.png",
+      "width": 2880,
+      "height": 1800,
+      "alt": "PAWEN Awards and Summit homepage with purple and gold event branding",
+      "caption": "The live PAWEN homepage and its event navigation."
+    },
+    "gallery": [
+      {
+        "src": "/images/projects/pawen-hero.webp",
+        "original": "/images/projects/originals/pawen-hero.png",
+        "width": 2880,
+        "height": 1800,
+        "alt": "PAWEN Awards and Summit homepage with purple and gold event branding",
+        "caption": "The live PAWEN homepage and its event navigation."
+      },
+      {
+        "src": "/images/projects/pawen-experiences.webp",
+        "original": "/images/projects/originals/pawen-experiences.png",
+        "width": 2560,
+        "height": 1536,
+        "alt": "PAWEN Summit, Exhibition, and Awards Gala experience cards",
+        "caption": "Three connected event experiences presented through a shared frontend system."
+      }
+    ]
   }
 ]

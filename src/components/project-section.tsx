@@ -16,8 +16,8 @@ export default function ProjectSection() {
       <div className='editorial-container editorial-grid grid gap-8 py-20 md:grid-cols-4 md:gap-0 md:py-28'>
         <SectionLabel number='02'>Selected work</SectionLabel>
         <div className='flex flex-col gap-8 md:col-span-2 md:col-start-3'>
-          <SectionHeading id='work-heading' text='Built for real use.' />
-          <p className='max-w-md text-base leading-relaxed text-gray-600'>A closer look at the products, systems, and business experiences I’ve helped bring to life.</p>
+          <SectionHeading id='work-heading' text='Payments, hiring and HR.' />
+          <p className='max-w-md text-base leading-relaxed text-gray-600'>Three engineering case studies covering independent product ownership, SaaS and enterprise software.</p>
           <Link href='/work' className='flex min-h-11 items-center gap-3 self-start text-sm hover:text-red-700'>View all work<ArrowUpRight aria-hidden='true' className='size-4' /></Link>
         </div>
       </div>
@@ -31,24 +31,22 @@ export default function ProjectSection() {
             <p className='hidden md:block'>{type}</p>
           </div>
           <div className='editorial-container py-4'>
-            <ProjectPreview media={project.cover} sizes='(max-width: 767px) 100vw, 90vw' />
+            <ProjectPreview media={project.cover} sizes={project.slug === 'hris' ? '(max-width: 876px) 80vw, 876px' : '(max-width: 767px) 100vw, 90vw'} />
             {project.galleryNote ? <p className='border-t border-gray-300 py-3 text-xs leading-relaxed text-gray-600'>Interface previews using fictional demo data.</p> : null}
           </div>
           <div className='editorial-container grid w-full grid-cols-1 items-end gap-6 py-8 md:grid-cols-4 md:gap-0 md:py-10'>
             <ProjectDetailsAction project={project} variant='panel' />
             <div className='project-caption flex flex-col gap-2 md:col-span-2 md:col-start-3 md:px-8'>
               <h3 className='text-3xl font-medium md:text-4xl'>{name}</h3>
-              <p className='text-sm'>{type}</p>
+              <p className='text-sm leading-relaxed'>{project.description}</p>
+              <p className='text-xs leading-relaxed'><span className='md:hidden'>{project.role} · </span>{project.tech_stack.slice(0, 3).join(' · ')}</p>
             </div>
           </div>
         </article>
       ))}
       <div className='editorial-container flex flex-col justify-between gap-5 py-8 text-sm sm:flex-row sm:items-center'>
-        <p className='text-gray-600'>More engineering work: job-search tooling and workforce management.</p>
-        <div className='flex flex-wrap gap-x-6 gap-y-2'>
-          <Link href='/work#openrolehq' className='flex min-h-11 items-center gap-3 hover:text-red-700'>OpenRoleHQ<ArrowUpRight className='size-4' aria-hidden='true' /></Link>
-          <Link href='/work#hris' className='flex min-h-11 items-center gap-3 hover:text-red-700'>HRIS<ArrowUpRight className='size-4' aria-hidden='true' /></Link>
-        </div>
+        <p className='text-gray-600'>More work in commerce, restaurant operations and events.</p>
+        <Link href='/work#leban-street' className='flex min-h-11 items-center gap-3 hover:text-red-700'>Explore more projects<ArrowUpRight className='size-4' aria-hidden='true' /></Link>
       </div>
     </section>
   )

@@ -3,6 +3,7 @@ import AnimatedAccordion from './animated-accordion'
 import { SectionHeading, SectionLabel } from './editorial'
 
 const faqs: FaqItem[] = [
+  { question: 'Are you available for full-time roles?', answer: 'Yes. I’m based in Osogbo, Nigeria (UTC+1) and open to remote frontend roles with Nigerian and international teams. Please share the role, team and working hours.' },
   { question: 'What kind of frontend projects do you work on?', answer: 'I build SaaS dashboards, e-commerce interfaces, marketing websites, and product workflows with React, Next.js, TypeScript, and Tailwind CSS.' },
   { question: 'Can you improve an existing React or Next.js app?', answer: 'Yes. I can review the current frontend, resolve UX issues, improve performance, and strengthen the architecture through focused updates.' },
   { question: 'Do you handle performance and technical SEO?', answer: 'Yes. My work includes Core Web Vitals, metadata, sitemaps, structured data, image loading, and crawlable page structure.' },

@@ -2,13 +2,13 @@ import type { Metadata } from 'next'
 
 export const siteConfig = {
   name: 'Codewithmercy',
-  title: 'Afolabi Ridwan Damilare | Frontend Engineer',
+  title: 'Afolabi Ridwan Damilare | Frontend Engineer – React & Next.js',
   titleTemplate: '%s | Codewithmercy',
   description:
-    'Frontend Engineer with 4+ years of experience architecting fast, scalable, and highly functional web applications using Next.js and TypeScript. I turn complex problems into digital products that drive real business results.',
+    'Frontend engineer in Osogbo, Nigeria with 4+ years building fintech, SaaS and commerce apps in React, Next.js and TypeScript. Open to remote roles and contracts.',
   shortDescription:
-    'I build fast, scalable web apps that drive real business results. Explore my portfolio to see high-performance frontend architecture in action.',
-  url: 'https://codewithmercy.codes',
+    'Explore my React and Next.js work across payments, hiring, HR and e-commerce. Available for remote roles and freelance projects.',
+  url: 'https://www.codewithmercy.codes',
   ogImage: '/og-image.png',
   ogImageAlt: 'Codewithmercy - Frontend Engineer Portfolio',
   locale: 'en_US',
@@ -21,7 +21,7 @@ export const siteConfig = {
   social: {
     github: 'https://github.com/mercyharbo',
     x: 'https://x.com/codewithmercy',
-    linkedin: 'https://linkedin.com/in/codewithmercy1',
+    linkedin: 'https://www.linkedin.com/in/codewithmercy1/',
     instagram: 'https://instagram.com/codewithmercy',
     twitterHandle: '@codewithmercy',
   },
@@ -32,7 +32,7 @@ export const siteUrl = siteConfig.url
 export const defaultKeywords = [
   'Frontend Developer',
   'React.js Developer',
-  'Next.js Expert',
+  'Next.js Developer',
   'TypeScript Developer',
   'Software Engineer',
   'Web Architecture',
@@ -122,10 +122,7 @@ export function createMetadata({
       images: [
         {
           url: resolvedImage,
-          width: 1200,
-          height: 630,
           alt: imageAlt,
-          type: 'image/png',
         },
       ],
     },

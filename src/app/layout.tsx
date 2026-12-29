@@ -1,8 +1,8 @@
+import { featuredProjects } from '@/lib/projects'
 import Footer from '@/components/Footer'
 import Header from '@/components/Header'
 import {
   createMetadata,
-  createProfilePageJsonLd,
   createWebsiteJsonLd,
 } from '@/lib/seo'
 import type { Metadata } from 'next'
@@ -22,7 +22,9 @@ export default function RootLayout({
 }: {
   children: React.ReactNode
 }) {
-  const jsonLd = [createProfilePageJsonLd(), createWebsiteJsonLd()]
+  const menuProjects = featuredProjects.slice(0, 2).map(({ slug, name, detailPath, cover }) => ({
+    slug, name, detailPath, image: cover.src,
+  }))
 
   return (
     <html lang='en' className='scroll-smooth' data-scroll-behavior='smooth'>
@@ -34,14 +36,8 @@ export default function RootLayout({
             src='https://gettinlytics.vercel.app/api/tracker/97fefa4e-9b4e-4c87-838c-e8d2155c56a7'
           ></script>
         ) : null}
-        {jsonLd.map((schema) => (
-          <script
-            key={schema['@type']}
-            type='application/ld+json'
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-          />
-        ))}
-        <Header />
+        <script type='application/ld+json' dangerouslySetInnerHTML={{ __html: JSON.stringify(createWebsiteJsonLd()) }} />
+        <Header menuProjects={menuProjects} />
         <main id='main-content' className='min-h-screen'>{children}</main>
         <Footer />
       </body>

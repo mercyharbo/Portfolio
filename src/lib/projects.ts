@@ -20,6 +20,7 @@ export interface Project {
   categories: string[]
   tech_stack: string[]
   website?: string
+  preview?: boolean
   detailPath: string
   role?: string
   cover: ProjectMedia
@@ -29,21 +30,10 @@ export interface Project {
 
 // Shared by the homepage, collection, navigation, and project pages.
 // Media and live destinations have one source of truth in projects.json.
-const displayOrder = ['leban-street', 'pawen', 'swiftlink', 'openrolehq', 'hris']
+export const workProjects: Project[] = projectData
+export const featuredProjects = workProjects.slice(0, 3)
 
-export const workProjects: Project[] = displayOrder.map(slug => {
-  const project = projectData.find(item => item.slug === slug)
-  if (!project) throw new Error(`Missing portfolio project: ${slug}`)
-  return project
-})
-
-export const featuredProjects = ['leban-street', 'pawen', 'swiftlink'].map(slug => {
-  const project = workProjects.find(item => item.slug === slug)
-  if (!project) throw new Error(`Missing featured project: ${slug}`)
-  return project
-})
-
-export const unavailableLinkLabel = 'Public link unavailable'
+export const unavailableLinkLabel = 'Private application'
 
 export function getProjectDetailHref(project: Project): string {
   return project.detailPath
